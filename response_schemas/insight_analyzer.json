@@ -1,0 +1,52 @@
+{
+  "agent_name": "Insight Analyzer Agent",
+  "agent_id": "69a4117a38cb68dd8f2cce45",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "summary": {
+      "total_responses": "string",
+      "avg_sentiment_score": "string",
+      "top_pain_point": "string"
+    },
+    "pain_points": [
+      {
+        "cluster_name": "string",
+        "description": "string",
+        "frequency": "string",
+        "severity": "string",
+        "sample_quotes": ["string"]
+      }
+    ],
+    "sentiment_breakdown": {
+      "positive": "string",
+      "negative": "string",
+      "neutral": "string"
+    },
+    "competitive_gaps": [
+      {
+        "competitor": "string",
+        "gap_description": "string",
+        "opportunity": "string"
+      }
+    ],
+    "high_value_candidates": [
+      {
+        "respondent_id": "string",
+        "name": "string",
+        "email": "string",
+        "reason": "string",
+        "score": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "category": "string"
+      }
+    ]
+  }
+}

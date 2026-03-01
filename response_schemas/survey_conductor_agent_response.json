@@ -1,0 +1,38 @@
+{
+  "agent_name": "Survey Conductor Agent",
+  "agent_id": "69a41179e81551a70aafadc4",
+  "description": "Generates structured survey questions based on PM's research goals and target persona, conducts the survey in a conversational chat interface, and stores responses",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "survey_title": "string",
+    "research_goal": "string",
+    "target_persona": "string",
+    "questions": [
+      {
+        "id": "string",
+        "question_text": "string",
+        "question_type": "string",
+        "category": "string"
+      }
+    ],
+    "suggested_intro": "string",
+    "estimated_duration": "string"
+  },
+  "example_response": {
+    "survey_title": "sample string",
+    "research_goal": "sample string",
+    "target_persona": "sample string",
+    "questions": [
+      {
+        "id": "sample string",
+        "question_text": "sample string",
+        "question_type": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "suggested_intro": "sample string",
+    "estimated_duration": "sample string"
+  }
+}

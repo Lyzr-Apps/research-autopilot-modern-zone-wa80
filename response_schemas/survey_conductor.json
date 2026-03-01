@@ -1,0 +1,22 @@
+{
+  "agent_name": "Survey Conductor Agent",
+  "agent_id": "69a41179e81551a70aafadc4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "survey_title": "string",
+    "research_goal": "string",
+    "target_persona": "string",
+    "questions": [
+      {
+        "id": "string",
+        "question_text": "string",
+        "question_type": "string",
+        "category": "string"
+      }
+    ],
+    "suggested_intro": "string",
+    "estimated_duration": "string"
+  }
+}

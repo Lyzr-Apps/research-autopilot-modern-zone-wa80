@@ -1,0 +1,36 @@
+{
+  "agent_name": "Backlog Sync Agent",
+  "agent_id": "69a41197996facda7ae1a889",
+  "description": "Converts selected research insights into well-structured GitHub issues with labels, descriptions, and priority tags for roadmap tracking",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "issues": [
+      {
+        "title": "string",
+        "description": "string",
+        "labels": [
+          "string"
+        ],
+        "priority": "string",
+        "source_insight": "string",
+        "status": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "issues": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "labels": [
+          "sample string"
+        ],
+        "priority": "sample string",
+        "source_insight": "sample string",
+        "status": "sample string"
+      }
+    ]
+  }
+}

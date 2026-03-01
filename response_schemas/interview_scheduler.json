@@ -1,0 +1,18 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a41196e44b8874d1582862",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "drafts": [
+      {
+        "recipient_name": "string",
+        "recipient_email": "string",
+        "subject": "string",
+        "body": "string",
+        "status": "string"
+      }
+    ]
+  }
+}

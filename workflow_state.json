@@ -1,0 +1,76 @@
+{
+  "app_name": "ResearchPilot",
+  "description": "AI-Powered User Research Assistant for Product Managers",
+  "agents": {
+    "survey_conductor": {
+      "agent_id": "69a41179e81551a70aafadc4",
+      "name": "Survey Conductor Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "tools": [],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "insight_analyzer": {
+      "agent_id": "69a4117a38cb68dd8f2cce45",
+      "name": "Insight Analyzer Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "interview_scheduler": {
+      "agent_id": "69a41196e44b8874d1582862",
+      "name": "Interview Scheduler Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "tools": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "action_names": ["GMAIL_SEND_EMAIL"]
+        }
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "backlog_sync": {
+      "agent_id": "69a41197996facda7ae1a889",
+      "name": "Backlog Sync Agent",
+      "type": "text",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [
+        {
+          "tool_name": "github",
+          "tool_source": "composio",
+          "action_names": ["GITHUB_CREATE_AN_ISSUE", "GITHUB_ADD_LABELS_TO_AN_ISSUE"]
+        }
+      ],
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    }
+  },
+  "agent_ids": [
+    "69a41179e81551a70aafadc4",
+    "69a4117a38cb68dd8f2cce45",
+    "69a41196e44b8874d1582862",
+    "69a41197996facda7ae1a889"
+  ]
+}

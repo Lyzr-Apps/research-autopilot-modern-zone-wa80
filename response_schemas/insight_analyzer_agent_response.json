@@ -1,0 +1,102 @@
+{
+  "agent_name": "Insight Analyzer Agent",
+  "agent_id": "69a4117a38cb68dd8f2cce45",
+  "description": "Analyzes collected survey responses to perform pain point clustering, sentiment analysis, and competitive gap identification; produces structured insights report with candidate flagging",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "total_responses": "string",
+      "avg_sentiment_score": "string",
+      "top_pain_point": "string"
+    },
+    "pain_points": [
+      {
+        "cluster_name": "string",
+        "description": "string",
+        "frequency": "string",
+        "severity": "string",
+        "sample_quotes": [
+          "string"
+        ]
+      }
+    ],
+    "sentiment_breakdown": {
+      "positive": "string",
+      "negative": "string",
+      "neutral": "string"
+    },
+    "competitive_gaps": [
+      {
+        "competitor": "string",
+        "gap_description": "string",
+        "opportunity": "string"
+      }
+    ],
+    "high_value_candidates": [
+      {
+        "respondent_id": "string",
+        "name": "string",
+        "email": "string",
+        "reason": "string",
+        "score": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "category": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "summary": {
+      "total_responses": "sample string",
+      "avg_sentiment_score": "sample string",
+      "top_pain_point": "sample string"
+    },
+    "pain_points": [
+      {
+        "cluster_name": "sample string",
+        "description": "sample string",
+        "frequency": "sample string",
+        "severity": "sample string",
+        "sample_quotes": [
+          "sample string"
+        ]
+      }
+    ],
+    "sentiment_breakdown": {
+      "positive": "sample string",
+      "negative": "sample string",
+      "neutral": "sample string"
+    },
+    "competitive_gaps": [
+      {
+        "competitor": "sample string",
+        "gap_description": "sample string",
+        "opportunity": "sample string"
+      }
+    ],
+    "high_value_candidates": [
+      {
+        "respondent_id": "sample string",
+        "name": "sample string",
+        "email": "sample string",
+        "reason": "sample string",
+        "score": "sample string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string",
+        "category": "sample string"
+      }
+    ]
+  }
+}

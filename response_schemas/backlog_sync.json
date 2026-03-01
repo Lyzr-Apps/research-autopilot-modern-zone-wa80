@@ -1,0 +1,19 @@
+{
+  "agent_name": "Backlog Sync Agent",
+  "agent_id": "69a41197996facda7ae1a889",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "issues": [
+      {
+        "title": "string",
+        "description": "string",
+        "labels": ["string"],
+        "priority": "string",
+        "source_insight": "string",
+        "status": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "PM Research Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "survey_conductor",
+      "type": "Agent",
+      "label": "Survey Conductor Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a41179e81551a70aafadc4"
+    },
+    {
+      "id": "insight_analyzer",
+      "type": "Agent",
+      "label": "Insight Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a4117a38cb68dd8f2cce45"
+    },
+    {
+      "id": "interview_scheduler",
+      "type": "Agent",
+      "label": "Interview Scheduler Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a41196e44b8874d1582862"
+    },
+    {
+      "id": "backlog_sync",
+      "type": "Agent",
+      "label": "Backlog Sync Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a41197996facda7ae1a889"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Research Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "survey_conductor" },
+    { "source": "survey_conductor", "target": "insight_analyzer" },
+    { "source": "insight_analyzer", "target": "interview_scheduler" },
+    { "source": "insight_analyzer", "target": "backlog_sync" },
+    { "source": "interview_scheduler", "target": "output_node" },
+    { "source": "backlog_sync", "target": "output_node" }
+  ]
+}
